@@ -39,21 +39,7 @@ Petite subtilité pensée pour être juste : quand un défi se termine, son clas
 
 ---
 
-## Aperçu
-
-> *(Ajoute ici 2 ou 3 captures d'écran : la page d'accueil, un classement, la création d'un défi. Une image vaut mille mots pour un recruteur.)*
-
-```
-[ Capture — Tableau de bord ]
-<img width="1899" height="944" alt="image" src="https://github.com/user-attachments/assets/956d2cea-2a00-4295-a56e-f85bb0768128" />
-
-
-[ Capture — Classement ]
-<img width="1893" height="946" alt="image" src="https://github.com/user-attachments/assets/e1b8c884-c060-4484-be92-b07646371a1a" />
-
-[ Capture — Page de connexion ]
-<img width="1892" height="944" alt="image" src="https://github.com/user-attachments/assets/6e195dba-d276-4a43-8d4b-853250ea5561" />
-```
+##
 
 ---
 
