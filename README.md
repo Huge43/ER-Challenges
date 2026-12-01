@@ -41,19 +41,27 @@ Petite subtilité pensée pour être juste : quand un défi se termine, son clas
 
 ## Aperçu
 
-> *(Ajoute ici 2 ou 3 captures d'écran : la page d'accueil, un classement, la création d'un défi. Une image vaut mille mots pour un recruteur.)*
+**Tableau de bord**
 
-```
-[ Capture — Tableau de bord ]
-<img width="1899" height="944" alt="image" src="https://github.com/user-attachments/assets/956d2cea-2a00-4295-a56e-f85bb0768128" />
+<img width="1899" alt="Tableau de bord" src="https://github.com/user-attachments/assets/956d2cea-2a00-4295-a56e-f85bb0768128" />
 
+**Classement**
 
-[ Capture — Classement ]
-<img width="1893" height="946" alt="image" src="https://github.com/user-attachments/assets/e1b8c884-c060-4484-be92-b07646371a1a" />
+<img width="1893" alt="Classement" src="https://github.com/user-attachments/assets/e1b8c884-c060-4484-be92-b07646371a1a" />
 
-[ Capture — Page de connexion ]
-<img width="1892" height="944" alt="image" src="https://github.com/user-attachments/assets/6e195dba-d276-4a43-8d4b-853250ea5561" />
-```
+**Page de connexion**
+
+<img width="1892" alt="Page de connexion" src="https://github.com/user-attachments/assets/6e195dba-d276-4a43-8d4b-853250ea5561" />
+
+### Maquette
+
+La maquette de l'application en version mobile (accueil, connexion, inscription, classement, profil, ajout d'une activité, menu) est disponible dans le dossier [`maquette/`](maquette/).
+
+<p>
+  <img width="250" alt="Maquette — Accueil" src="maquette/Accueil%20%C2%B7%20Elite%20Runners.png" />
+  <img width="250" alt="Maquette — Classement" src="maquette/Classement%20%C2%B7%20Elite%20Runners.png" />
+  <img width="250" alt="Maquette — Profil public" src="maquette/Profil%20public%20%C2%B7%20Camille%20Martin%20%C2%B7%20Elite%20Runners.png" />
+</p>
 
 ---
 
@@ -63,7 +71,7 @@ Ce projet m'a permis de mettre en pratique et de démontrer :
 
 - **Le développement full-stack** : je maîtrise aussi bien la partie visible (interface utilisateur) que la partie serveur (logique et données).
 - **La conception d'une base de données** et la gestion d'informations structurées (membres, défis, activités).
-- **La sécurité** : authentification des utilisateurs, mots de passe chiffrés, gestion des droits (un membre ordinaire ne peut pas faire les mêmes actions qu'un administrateur).
+- **La sécurité** : authentification des utilisateurs, mots de passe hachés (jamais stockés en clair), gestion des droits (un membre ordinaire ne peut pas faire les mêmes actions qu'un administrateur).
 - **La création d'interfaces soignées et responsives** : l'application s'adapte automatiquement à l'ordinateur comme au téléphone.
 - **La traduction d'un besoin réel en produit fonctionnel** : partir d'un problème concret vécu dans ma communauté et livrer une solution complète.
 - **L'autonomie et la persévérance** : mener un projet d'envergure seul, de la première ligne de code jusqu'au produit fini.
@@ -79,7 +87,7 @@ Pour les lecteurs techniques, voici les principaux outils employés :
 | **Interface (front-end)** | React, Vite, React Router, Axios |
 | **Serveur (back-end)** | Node.js, Express |
 | **Base de données** | MongoDB (MongoDB Atlas) |
-| **Sécurité** | Authentification par jetons (JWT), chiffrement des mots de passe (bcrypt) |
+| **Sécurité** | Authentification par jetons (JWT), hachage des mots de passe (bcrypt) |
 | **Design** | Bulma, police Poppins, icônes Material Symbols |
 
 En termes simples : l'application repose sur des technologies modernes et largement utilisées dans l'industrie du développement web.
@@ -167,7 +175,6 @@ Fonctionnalités prévues pour les prochaines versions :
 - **Mode équipes** : des équipes qui s'affrontent au sein d'un même défi.
 - **Photos et médias** associés aux activités.
 - **Notifications** pour garder la communauté engagée.
-- **Mise en ligne** de l'application pour un accès public.
 
 ---
 
